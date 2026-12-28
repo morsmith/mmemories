@@ -1,16 +1,17 @@
-There was a moment when talking to one of my oldest friends about Jonathan's alcoholism, I realized I had some kind of amnesia. I would tell her, hushed and feeling heavy imparting something shocking, "You won't believe this, but Jonathan is an alcoholic and I have been living alongside his blackouts for years. We just had a bad one last week." She would say-"Morgan- this is not news. You told me this last winter and also a year ago and also three years before that. I know already." I would be so astonished- she did? I did? Why can't I remember?
+There was a moment when talking to one of my oldest friends about Jonathan's alcoholism, I realized I had some kind of amnesia. I would tell her, hushed and feeling heavy about imparting something shocking, "You won't believe this, but Jonathan is an alcoholic and I have been living alongside his blackouts for years. We just had a bad one last week." She would say-"Morgan- this is not news. You told me this last winter and also a year ago and also three years before that. I know about it already." I would be so astonished and confused- she did? I did? Why can't I remember?
 
 
 
-I have a box of diaries that I have kept since I was 9 years old. I had a feeling that answers to my confusion were in that box. I wrote entries for years, but did not reread them or string them together in a pattern. Two separate doctors have diagnosed me with ADHD. The diary entries stop exhisting when I close the paper pages and it goes in the diary box.
+I have a box of diaries that I have kept since I was 9 years old. I had a feeling that answers to my confusion were in that box. I wrote entries for years, but did not reread them or string them together in a pattern. Two separate doctors have diagnosed me with ADHD. The diary entries stop existing when I close the paper pages together and it goes in the diary box.
 
-This project is for myself, not for you. It is so I can "see" my entries all in one place, without my object-permanence lapse wiping the moments from view while I barrel down one short-term chaotic week to the next. The moments I rest, I check out from the world in order to calm down and then go back into high intensity again.
+This project is for myself, not for you. It is so I can "see" my paper entries all in one place, without my object-permanence-lapse wiping the moments from view while I barrel down one short-term chaotic week to the next. And during the days I rest, I check out from the world in order to fully calm down, alone, and then go back into high intensity again. 
 
 
-my notes app notes from summer 2026: 
+my notes app notes from summer 2026 when i was coming up with this project: 
 
-It's a live journal from 2000's
-My generation. Nostalgic because it's literally my memories 
+i need to put all my diary entries in my journals compiled in a big list and on one page so I can see the pattern and where things were going good or going bad. What was I even doing when this was happening? The entries need to be clickable. Digital diary entries.
+oh i just reinvented live journal ok
+why not. it's very generation. Nostalgic because it's literally my memories, and I had a xanga once in 2003. But old xanga got deleted, like everything and all good old internet does eventually. It's out of our control.  and I don't trust other platforms with my information, so it needs to be my own platform. 
 Trying to understand who I was in a 12 year relationship with an alcoholic 
 With codependent issues: not knowing what I was feeling, outsourcing to others if Jonathan was an alcoholic when he said he wasn't, not trusting my own memories, instantly forgetting a blackout and BELIEVING it wouldn't happen again (why? Why though?)
 --- sifting through my memories but I need a visual, clickable structure (my box of journals are confusing and overwhelming. My mom told me to write an X on the calendar ever time he had a black out to know if it was getting better or worse, but I have adhd and I forget whatever is not in front of me?
