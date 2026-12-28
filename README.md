@@ -1,4 +1,4 @@
-There was a moment when talking to one of my oldest friends about Jonathan's alcoholism, I realized I had some kind of amnesia. I would, hushed and bearing heaviness, go "You won't believe this, but Jonathan is an alcoholic and I have been living alongside his blackouts for years. We just had a bad one last week." She would say-"Morgan- this is not news. You told me this last winter and also a year ago and also three years before that. I know already." I would be so astonished- she did? I did? Why can't I remember?
+There was a moment when talking to one of my oldest friends about Jonathan's alcoholism, I realized I had some kind of amnesia. I would tell her, hushed and feeling heavy imparting something shocking, "You won't believe this, but Jonathan is an alcoholic and I have been living alongside his blackouts for years. We just had a bad one last week." She would say-"Morgan- this is not news. You told me this last winter and also a year ago and also three years before that. I know already." I would be so astonished- she did? I did? Why can't I remember?
 
 
 
