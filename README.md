@@ -11,7 +11,10 @@ my notes app notes from summer 2026 when i was coming up with this project:
 
 i need to put all my diary entries in my journals compiled in a big list and on one page so I can see the pattern and where things were going good or going bad. What was I even doing when this was happening? The entries need to be clickable. Digital diary entries.
 oh i just reinvented live journal ok
-why not. it's very generation. Nostalgic because it's literally my memories, and I had a xanga once in 2003. But old xanga got deleted, like everything and all good old internet does eventually. It's out of our control.  and I don't trust other platforms with my information, so it needs to be my own platform. 
+
+
+well that's fine, it's like a live journal or some kind of mash up of old school socials. it's from my generation so it's what I remember.  it's literally my memories. 
+I had a xanga once in 2003. But old xanga got deleted, like everything and all good old internet does eventually. It's out of our control.  and I don't trust other platforms with my information, so it needs to be my own platform. 
 Trying to understand who I was in a 12 year relationship with an alcoholic 
 With codependent issues: not knowing what I was feeling, outsourcing to others if Jonathan was an alcoholic when he said he wasn't, not trusting my own memories, instantly forgetting a blackout and BELIEVING it wouldn't happen again (why? Why though?)
 --- sifting through my memories but I need a visual, clickable structure (my box of journals are confusing and overwhelming. My mom told me to write an X on the calendar ever time he had a black out to know if it was getting better or worse, but I have adhd and I forget whatever is not in front of me?
